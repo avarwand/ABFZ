@@ -60,19 +60,33 @@ ABFZ runs entirely offline. It collects no data and sends nothing anywhere. Your
 
 ## License
 
-**ABFZ is freeware**: free to use for personal and commercial purposes, and free to share as long as it stays **complete, unmodified, free of charge**, and credited to **Avarwand**. Selling it, modifying it, or claiming it as your own is not allowed. ABFZ is provided **"as is"**, without warranty.
+ABFZ is **freeware**, released under a custom End User License Agreement (EULA) by **Avarwand**.
 
-The legally binding terms are in the [LICENSE](LICENSE.md) file.
+You may use and share ABFZ free of charge, subject to the terms of the included [LICENSE.md](LICENSE.md).
+
+ABFZ is provided **"as is"**, without warranty of any kind.
 
 ---
 
-## Contact
+## Code Statistics
+
+Initial Release: December 2025 <br>
+Latest Update: November 2026 (v1.4.4.1)
+
+![Code lines Progression and Complexity Progression](docs/statistics_Codelines_Complexity.svg)
+
+---
+
+## Contributing
+
+ABFZ is primarily maintained by Avarwand.
+Suggestions, bug reports, and improvement ideas are welcome. Pull requests are currently not accepted.
+
+---
+
+## About
 
 **Developed by Avarwand Software**
-
-**Initial Release:** December 2025 <br> 
-**Latest Update:** November 2026 (v1.4.4.1)
-
 
 📧 [avarwand@yahoo.com](mailto:avarwand@yahoo.com)  
 🌐 [github.com/avarwand](https://github.com/avarwand/)
