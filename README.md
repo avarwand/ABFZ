@@ -4,6 +4,8 @@ Avarwand
 
 # Batch File Zipper
 
+[![WinGet Package](https://img.shields.io/winget/v/Avarwand.ABFZ?style=for-the-badge&logo=windows&logoColor=white&label=WINGET&labelColor=1F1F1F&color=0078D4)](https://winstall.app/apps/Avarwand.ABFZ)
+
 </div>
 
 A **lightweight, fully offline** tool for **batch compressing files and folders** into individual archives, with optional password protection for each one.
